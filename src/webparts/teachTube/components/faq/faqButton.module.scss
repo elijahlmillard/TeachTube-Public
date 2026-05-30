@@ -1,0 +1,30 @@
+@import '../variables';
+
+.faqButton {
+  padding: 0.55rem 1rem;
+  background: rgba(255, 255, 255, 0.08);
+  color: $white;
+  border: 1.5px solid rgba(255, 255, 255, 0.2);
+  border-radius: $border-radius-sm;
+  font-size: 0.875rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.15s ease;
+  white-space: nowrap;
+  text-align: left;
+  width: 100%;
+
+  &:hover {
+    background: $primary;
+    color: $white;
+    border-color: $primary;
+    transform: translateX(3px);
+  }
+
+  &:active {
+    background: $primary-dark;
+    border-color: $primary-dark;
+    color: $white;
+    transform: translateX(0);
+  }
+}

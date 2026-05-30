@@ -1,0 +1,77 @@
+@import '../variables';
+
+.homePage {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  width: 100%;
+  max-width: 860px;
+}
+
+.header {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.welcome {
+  font-size: 1.75rem;
+  font-weight: 700;
+  color: $text-primary;
+}
+
+.subtitle {
+  color: $text-secondary;
+  font-size: 1rem;
+}
+
+.buckets {
+  display: flex;
+  flex-direction: row;
+  gap: 1.25rem;
+  flex-wrap: wrap;
+  align-items: flex-start;
+}
+
+.feedbackBtn {
+  padding: 0.75rem 1.5rem;
+  background: $secondary;
+  color: $navy;
+  border: none;
+  border-radius: $border-radius;
+  font-weight: 700;
+  font-size: 0.95rem;
+  cursor: pointer;
+  align-self: center;
+  transition: all 0.15s ease;
+  box-shadow: $shadow-sm;
+
+  &:hover {
+    background: $secondary-dark;
+    box-shadow: $shadow-md;
+    transform: translateY(-1px);
+  }
+
+  &:active {
+    transform: translateY(0);
+  }
+}
+
+// ─── Responsive ───────────────────────────────────────────────────────────────
+@media (max-width: 1024px) {
+  .homePage {
+    width: 100%;
+    box-sizing: border-box;
+    overflow-x: hidden;
+  }
+
+  .buckets {
+    flex-direction: column;
+    width: 100%;
+  }
+
+  .feedbackBtn {
+    width: 100%;
+    text-align: center;
+  }
+}

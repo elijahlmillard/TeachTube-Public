@@ -1,0 +1,40 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/package-solution.schema.json",
+  "solution": {
+    "name": "teach-tube-client-side-solution",
+    "id": "29bc8427-7650-4858-a9bb-8f055b76b0eb",
+    "version": "1.0.1.14",
+    "includeClientSideAssets": true,
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "developer": {
+      "name": "",
+      "websiteUrl": "",
+      "privacyUrl": "",
+      "termsOfUseUrl": "",
+      "mpnId": "Undefined-1.22.2"
+    },
+    "metadata": {
+      "shortDescription": {
+        "default": "teach-tube description"
+      },
+      "longDescription": {
+        "default": "teach-tube description"
+      },
+      "screenshotPaths": [],
+      "videoUrl": "",
+      "categories": []
+    },
+    "features": [
+      {
+        "title": "teach-tube Feature",
+        "description": "The feature that activates elements of the teach-tube solution.",
+        "id": "b09c6e81-b804-42bd-a233-c56d5f4c8ad2",
+        "version": "1.0.0.0"
+      }
+    ]
+  },
+  "paths": {
+    "zippedPackage": "solution/teach-tube.sppkg"
+  }
+}

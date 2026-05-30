@@ -1,0 +1,45 @@
+// ─── TeachTube Brand Colors ───────────────────────────────────────────────────
+$primary: #005DAB;
+$secondary: #F0B310;
+
+// Derived
+$primary-dark: #004A8C;
+$primary-light: #E8F0FA;
+$secondary-dark: #C99200;
+$secondary-light: #FDF6DC;
+
+// ─── Dark Theme ───────────────────────────────────────────────────────────────
+$navy: #0A1628;
+$navy-light: #132038;
+$navy-border: #1E3050;
+
+// ─── Neutrals ─────────────────────────────────────────────────────────────────
+$white: #FFFFFF;
+$gray-50: #F9FAFB;
+$gray-100: #F3F4F6;
+$gray-200: #E5E7EB;
+$gray-400: #9CA3AF;
+$gray-600: #4B5563;
+$gray-900: #111827;
+
+// ─── Semantic ─────────────────────────────────────────────────────────────────
+$text-primary: $white;
+$text-secondary: rgba(255, 255, 255, 0.75);
+$text-muted: rgba(255, 255, 255, 0.45);
+$text-on-dark: rgba(255, 255, 255, 0.9);
+$text-muted-on-dark: rgba(255, 255, 255, 0.5);
+$border: $navy-border;
+$background: #080F1E;
+$surface: #162440;
+
+// ─── Layout ───────────────────────────────────────────────────────────────────
+$sidebar-width: 220px;
+$topbar-height: 56px;
+$border-radius: 8px;
+$border-radius-sm: 4px;
+
+// ─── Shadows ──────────────────────────────────────────────────────────────────
+$shadow-sm: 0 1px 3px rgba(0,0,0,0.08);
+$shadow-md: 0 4px 12px rgba(0,0,0,0.12);
+$shadow-lg: 0 8px 24px rgba(0,0,0,0.16);
+$shadow-gold: 0 0 0 3px rgba(240, 179, 16, 0.3);

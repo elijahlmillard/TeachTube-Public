@@ -1,0 +1,96 @@
+@import '../variables';
+
+.feedbackWrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  background: $surface;
+  border-radius: $border-radius;
+  padding: 1.25rem;
+  box-shadow: $shadow-sm;
+  border-top: 3px solid $secondary;
+  margin-top: 1rem;
+}
+
+.feedbackLabel {
+  color: $text-muted-on-dark;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  font-size: 0.7rem;
+}
+
+.stars {
+  display: flex;
+  flex-direction: row;
+  gap: 0.25rem;
+}
+
+.star {
+  font-size: 1.75rem;
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: $navy-border;
+  padding: 0;
+  transition: all 0.1s ease;
+  line-height: 1;
+
+  &:hover {
+    transform: scale(1.2);
+  }
+}
+
+.starActive {
+  color: $secondary;
+}
+
+.message {
+  width: 100%;
+  background: $navy;
+  border: 1px solid $navy-border;
+  border-radius: $border-radius-sm;
+  color: $white;
+  padding: 0.6rem 0.75rem;
+  font-size: 0.875rem;
+  font-family: 'Segoe UI', sans-serif;
+  resize: none;
+
+  &::placeholder {
+    color: $text-muted-on-dark;
+  }
+
+  &:focus {
+    outline: none;
+    border-color: $primary;
+  }
+}
+
+.submitBtn {
+  align-self: flex-start;
+  padding: 0.5rem 1.25rem;
+  background: $secondary;
+  color: $navy;
+  border: none;
+  border-radius: $border-radius-sm;
+  font-weight: 700;
+  font-size: 0.875rem;
+  cursor: pointer;
+  transition: all 0.15s ease;
+
+  &:hover {
+    background: $secondary-dark;
+  }
+}
+
+.submitted {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.checkmark {
+  color: $secondary;
+  font-size: 1.25rem;
+  font-weight: 700;
+}

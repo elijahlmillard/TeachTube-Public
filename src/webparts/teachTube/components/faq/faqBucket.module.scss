@@ -1,0 +1,43 @@
+@import '../variables';
+
+.bucket {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  background: $surface;
+  border-radius: $border-radius;
+  padding: 1.25rem;
+  box-shadow: $shadow-sm;
+  border-left: 4px solid $primary;
+  min-width: 200px;
+  flex: 1;
+  max-width: 280px;
+  transition: box-shadow 0.15s ease;
+
+  &:hover {
+    box-shadow: $shadow-md;
+  }
+}
+
+.bucketLabel {
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: $primary;
+  font-size: 0.75rem;
+}
+
+.buttons {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+// ─── Responsive ───────────────────────────────────────────────────────────────
+@media (max-width: 1024px) {
+  .bucket {
+    max-width: 100%;
+    width: 100%;
+    box-sizing: border-box;
+  }
+}

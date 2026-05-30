@@ -1,0 +1,251 @@
+@import '../../../teachTube/components/_variables';
+
+.taxonomyManager {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.header {
+  background: #ffffff;
+  border: 0.5px solid #e5e7eb;
+  border-radius: 8px;
+  padding: 16px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+}
+
+.headerLeft {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.eyebrow {
+  font-size: 10px;
+  color: #6b7280;
+  letter-spacing: 0.8px;
+  text-transform: uppercase;
+}
+
+.title {
+  font-size: 22px;
+  font-weight: 500;
+  color: #111827;
+  margin: 0;
+}
+
+.headerRight {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.userLabel {
+  font-size: 12px;
+  color: #6b7280;
+}
+
+.badgeBlue {
+  background: #dbeafe;
+  color: #1e40af;
+  font-size: 11px;
+  font-weight: 500;
+  padding: 3px 10px;
+  border-radius: 20px;
+}
+
+.badgeAmber {
+  background: #fef3c7;
+  color: #92400e;
+  font-size: 11px;
+  font-weight: 500;
+  padding: 3px 10px;
+  border-radius: 20px;
+}
+
+.tabs {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.tab {
+  padding: 6px 16px;
+  border-radius: 20px;
+  border: 0.5px solid #d1d5db;
+  background: #ffffff;
+  color: #374151;
+  font-size: 13px;
+  font-family: 'Segoe UI', sans-serif;
+  cursor: pointer;
+
+  &:hover {
+    border-color: #1a2744;
+    color: #1a2744;
+  }
+}
+
+.tabActive {
+  background: #1a2744;
+  color: #ffffff;
+  border-color: #1a2744;
+}
+
+.mainRow {
+  display: grid;
+  grid-template-columns: 1fr 280px;
+  gap: 16px;
+  align-items: flex-start;
+}
+
+.card {
+  background: #ffffff;
+  border: 0.5px solid #e5e7eb;
+  border-radius: 8px;
+  padding: 16px 18px;
+}
+
+.safeCard {
+  background: #ffffff;
+  border: 0.5px solid #e5e7eb;
+  border-radius: 8px;
+  padding: 16px 18px;
+  position: sticky;
+  top: 24px;
+}
+
+.cardTitle {
+  font-size: 15px;
+  font-weight: 500;
+  color: #111827;
+  margin: 0 0 4px 0;
+}
+
+.cardSub {
+  font-size: 11px;
+  color: #6b7280;
+  margin: 0 0 16px 0;
+  line-height: 1.5;
+}
+
+.addRow {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+
+.input {
+  flex: 1;
+  border: 0.5px solid #d1d5db;
+  border-radius: 6px;
+  padding: 8px 10px;
+  font-size: 13px;
+  font-family: 'Segoe UI', sans-serif;
+  color: #111827;
+
+  &:focus {
+    outline: none;
+    border-color: #2563b0;
+  }
+}
+
+.btnAdd {
+  background: #1a2744;
+  color: #ffffff;
+  border: none;
+  border-radius: 6px;
+  padding: 8px 16px;
+  font-size: 13px;
+  font-family: 'Segoe UI', sans-serif;
+  cursor: pointer;
+  white-space: nowrap;
+
+  &:hover { background: #2563b0; }
+}
+
+.termList {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-bottom: 20px;
+}
+
+.termItem {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 12px;
+  border: 0.5px solid #e5e7eb;
+  border-radius: 6px;
+  background: #f9fafb;
+}
+
+.termInfo {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.termName {
+  font-size: 13px;
+  font-weight: 500;
+  color: #111827;
+}
+
+.termStatus {
+  font-size: 10px;
+  color: #6b7280;
+}
+
+.termActions {
+  display: flex;
+  gap: 6px;
+  align-items: center;
+}
+
+.btnIcon {
+  background: #ffffff;
+  border: 0.5px solid #e5e7eb;
+  border-radius: 4px;
+  padding: 4px 8px;
+  font-size: 13px;
+  cursor: pointer;
+
+  &:hover { background: #f3f4f6; }
+}
+
+.btnRetire {
+  background: #ffffff;
+  color: #374151;
+  border: 0.5px solid #d1d5db;
+  border-radius: 4px;
+  padding: 4px 10px;
+  font-size: 12px;
+  font-family: 'Segoe UI', sans-serif;
+  cursor: pointer;
+
+  &:hover { background: #f9fafb; }
+}
+
+.infoBox {
+  border-top: 0.5px solid #e5e7eb;
+  padding-top: 16px;
+  margin-top: 8px;
+}
+
+.infoTitle {
+  font-size: 13px;
+  font-weight: 500;
+  color: #111827;
+  margin: 0 0 8px 0;
+}
+
+.infoItem {
+  font-size: 11px;
+  color: #6b7280;
+  margin: 0 0 6px 0;
+  line-height: 1.5;
+}

@@ -1,0 +1,19 @@
+{
+  "@microsoft/generator-sharepoint": {
+    "useGulp": false,
+    "plusBeta": false,
+    "isCreatingSolution": false,
+    "nodeVersion": "22.22.0",
+    "sdksVersions": {},
+    "version": "1.22.2",
+    "libraryName": "teach-tube",
+    "libraryId": "29bc8427-7650-4858-a9bb-8f055b76b0eb",
+    "environment": "spo",
+    "packageManager": "npm",
+    "solutionName": "teach-tube",
+    "solutionShortDescription": "teach-tube description",
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "componentType": "webpart"
+  }
+}

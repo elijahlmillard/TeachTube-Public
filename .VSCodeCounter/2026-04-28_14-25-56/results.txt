@@ -1,0 +1,122 @@
+Date : 2026-04-28 14:25:56
+Directory : c:\Users\ElijahMillard\Documents\TeachTube
+Total : 66 files,  23234 codes, 323 comments, 460 blanks, all 24017 lines
+
+Languages
++--------------------+------------+------------+------------+------------+------------+
+| language           | files      | code       | comment    | blank      | total      |
++--------------------+------------+------------+------------+------------+------------+
+| JSON               |         13 |     20,148 |         10 |         21 |     20,179 |
+| SCSS               |         14 |      1,406 |         18 |        224 |      1,648 |
+| TypeScript JSX     |         23 |      1,029 |        110 |        141 |      1,280 |
+| TypeScript         |         11 |        412 |         18 |         43 |        473 |
+| JavaScript         |          3 |        184 |        167 |          2 |        353 |
+| Markdown           |          1 |         48 |          0 |         29 |         77 |
+| JSON with Comments |          1 |          7 |          0 |          0 |          7 |
++--------------------+------------+------------+------------+------------+------------+
+
+Directories
++-----------------------------------------------------------------------------------------------------------------+------------+------------+------------+------------+------------+
+| path                                                                                                            | files      | code       | comment    | blank      | total      |
++-----------------------------------------------------------------------------------------------------------------+------------+------------+------------+------------+------------+
+| .                                                                                                               |         66 |     23,234 |        323 |        460 |     24,017 |
+| . (Files)                                                                                                       |          6 |     20,213 |        167 |         34 |     20,414 |
+| config                                                                                                          |          8 |         99 |          2 |         10 |        111 |
+| src                                                                                                             |         52 |      2,922 |        154 |        416 |      3,492 |
+| src\webparts                                                                                                    |         52 |      2,922 |        154 |        416 |      3,492 |
+| src\webparts\helloWorld                                                                                         |         11 |        632 |          8 |         94 |        734 |
+| src\webparts\helloWorld (Files)                                                                                 |          2 |         32 |          4 |          6 |         42 |
+| src\webparts\helloWorld\components                                                                              |          6 |        528 |          4 |         86 |        618 |
+| src\webparts\helloWorld\components (Files)                                                                      |          3 |        472 |          4 |         78 |        554 |
+| src\webparts\helloWorld\components\pages                                                                        |          2 |         25 |          0 |          2 |         27 |
+| src\webparts\helloWorld\components\search                                                                       |          1 |         31 |          0 |          6 |         37 |
+| src\webparts\helloWorld\loc                                                                                     |          2 |         34 |          0 |          2 |         36 |
+| src\webparts\helloWorld\mock                                                                                    |          1 |         38 |          0 |          0 |         38 |
+| src\webparts\teachTube                                                                                          |         41 |      2,290 |        146 |        322 |      2,758 |
+| src\webparts\teachTube (Files)                                                                                  |          3 |        132 |          7 |         25 |        164 |
+| src\webparts\teachTube\components                                                                               |         32 |      1,914 |        124 |        280 |      2,318 |
+| src\webparts\teachTube\components (Files)                                                                       |          4 |        133 |         11 |         22 |        166 |
+| src\webparts\teachTube\components\faq                                                                           |          4 |        107 |          9 |         14 |        130 |
+| src\webparts\teachTube\components\layout                                                                        |          7 |        324 |         24 |         48 |        396 |
+| src\webparts\teachTube\components\pages                                                                         |          6 |        596 |         37 |         90 |        723 |
+| src\webparts\teachTube\components\resources                                                                     |          7 |        239 |          8 |         39 |        286 |
+| src\webparts\teachTube\components\search                                                                        |          4 |        515 |         35 |         67 |        617 |
+| src\webparts\teachTube\hooks                                                                                    |          1 |         12 |          5 |          5 |         22 |
+| src\webparts\teachTube\loc                                                                                      |          2 |         34 |          0 |          2 |         36 |
+| src\webparts\teachTube\mock                                                                                     |          1 |        185 |          6 |          8 |        199 |
+| src\webparts\teachTube\models                                                                                   |          1 |         13 |          4 |          1 |         18 |
+| src\webparts\teachTube\services                                                                                 |          1 |          0 |          0 |          1 |          1 |
++-----------------------------------------------------------------------------------------------------------------+------------+------------+------------+------------+------------+
+
+Files
++-----------------------------------------------------------------------------------------------------------------+--------------------+------------+------------+------------+------------+
+| filename                                                                                                        | language           | code       | comment    | blank      | total      |
++-----------------------------------------------------------------------------------------------------------------+--------------------+------------+------------+------------+------------+
+| c:\Users\ElijahMillard\Documents\TeachTube\.eslintrc.js                                                         | JavaScript         |        152 |        167 |          2 |        321 |
+| c:\Users\ElijahMillard\Documents\TeachTube\.yo-rc.json                                                          | JSON               |         19 |          0 |          1 |         20 |
+| c:\Users\ElijahMillard\Documents\TeachTube\README.md                                                            | Markdown           |         48 |          0 |         29 |         77 |
+| c:\Users\ElijahMillard\Documents\TeachTube\config\config.json                                                   | JSON               |         27 |          0 |          1 |         28 |
+| c:\Users\ElijahMillard\Documents\TeachTube\config\deploy-azure-storage.json                                     | JSON               |          7 |          0 |          1 |          8 |
+| c:\Users\ElijahMillard\Documents\TeachTube\config\package-solution.json                                         | JSON               |         40 |          0 |          1 |         41 |
+| c:\Users\ElijahMillard\Documents\TeachTube\config\rig.json                                                      | JSON               |          4 |          2 |          2 |          8 |
+| c:\Users\ElijahMillard\Documents\TeachTube\config\sass.json                                                     | JSON               |          4 |          0 |          1 |          5 |
+| c:\Users\ElijahMillard\Documents\TeachTube\config\serve.json                                                    | JSON               |          6 |          0 |          1 |          7 |
+| c:\Users\ElijahMillard\Documents\TeachTube\config\typescript.json                                               | JSON               |          7 |          0 |          3 |         10 |
+| c:\Users\ElijahMillard\Documents\TeachTube\config\write-manifests.json                                          | JSON               |          4 |          0 |          0 |          4 |
+| c:\Users\ElijahMillard\Documents\TeachTube\package-lock.json                                                    | JSON               |     19,934 |          0 |          1 |     19,935 |
+| c:\Users\ElijahMillard\Documents\TeachTube\package.json                                                         | JSON               |         53 |          0 |          1 |         54 |
+| c:\Users\ElijahMillard\Documents\TeachTube\src\webparts\helloWorld\HelloWorldWebPart.manifest.json              | JSON               |         21 |          4 |          4 |         29 |
+| c:\Users\ElijahMillard\Documents\TeachTube\src\webparts\helloWorld\HelloWorldWebPart.ts                         | TypeScript         |         11 |          0 |          2 |         13 |
+| c:\Users\ElijahMillard\Documents\TeachTube\src\webparts\helloWorld\components\HelloWorld.module.scss            | SCSS               |        454 |          0 |         73 |        527 |
+| c:\Users\ElijahMillard\Documents\TeachTube\src\webparts\helloWorld\components\HelloWorld.tsx                    | TypeScript JSX     |          5 |          4 |          3 |         12 |
+| c:\Users\ElijahMillard\Documents\TeachTube\src\webparts\helloWorld\components\app.tsx                           | TypeScript JSX     |         13 |          0 |          2 |         15 |
+| c:\Users\ElijahMillard\Documents\TeachTube\src\webparts\helloWorld\components\pages\contentPage.tsx             | TypeScript JSX     |         15 |          0 |          1 |         16 |
+| c:\Users\ElijahMillard\Documents\TeachTube\src\webparts\helloWorld\components\pages\homePage.tsx                | TypeScript JSX     |         10 |          0 |          1 |         11 |
+| c:\Users\ElijahMillard\Documents\TeachTube\src\webparts\helloWorld\components\search\searchBar.tsx              | TypeScript JSX     |         31 |          0 |          6 |         37 |
+| c:\Users\ElijahMillard\Documents\TeachTube\src\webparts\helloWorld\loc\en-us.js                                 | JavaScript         |         16 |          0 |          0 |         16 |
+| c:\Users\ElijahMillard\Documents\TeachTube\src\webparts\helloWorld\loc\mystrings.d.ts                           | TypeScript         |         18 |          0 |          2 |         20 |
+| c:\Users\ElijahMillard\Documents\TeachTube\src\webparts\helloWorld\mock\mockContent.ts                          | TypeScript         |         38 |          0 |          0 |         38 |
+| c:\Users\ElijahMillard\Documents\TeachTube\src\webparts\teachTube\TeachTubeWebPart.manifest.json                | JSON               |         22 |          4 |          4 |         30 |
+| c:\Users\ElijahMillard\Documents\TeachTube\src\webparts\teachTube\TeachTubeWebPart.ts                           | TypeScript         |        102 |          0 |         20 |        122 |
+| c:\Users\ElijahMillard\Documents\TeachTube\src\webparts\teachTube\components\ITeachTubeProps.ts                 | TypeScript         |          7 |          0 |          1 |          8 |
+| c:\Users\ElijahMillard\Documents\TeachTube\src\webparts\teachTube\components\TeachTube.module.scss              | SCSS               |          9 |          0 |          1 |         10 |
+| c:\Users\ElijahMillard\Documents\TeachTube\src\webparts\teachTube\components\TeachTube.tsx                      | TypeScript JSX     |         85 |          4 |         14 |        103 |
+| c:\Users\ElijahMillard\Documents\TeachTube\src\webparts\teachTube\components\_variables.scss                    | SCSS               |         32 |          7 |          6 |         45 |
+| c:\Users\ElijahMillard\Documents\TeachTube\src\webparts\teachTube\components\faq\faqBucket.module.scss          | SCSS               |         37 |          1 |          5 |         43 |
+| c:\Users\ElijahMillard\Documents\TeachTube\src\webparts\teachTube\components\faq\faqBucket.tsx                  | TypeScript JSX     |         26 |          4 |          3 |         33 |
+| c:\Users\ElijahMillard\Documents\TeachTube\src\webparts\teachTube\components\faq\faqButton.module.scss          | SCSS               |         27 |          0 |          3 |         30 |
+| c:\Users\ElijahMillard\Documents\TeachTube\src\webparts\teachTube\components\faq\faqButton.tsx                  | TypeScript JSX     |         17 |          4 |          3 |         24 |
+| c:\Users\ElijahMillard\Documents\TeachTube\src\webparts\teachTube\components\layout\layout.module.scss          | SCSS               |         32 |          1 |          4 |         37 |
+| c:\Users\ElijahMillard\Documents\TeachTube\src\webparts\teachTube\components\layout\layout.tsx                  | TypeScript JSX     |         36 |          3 |          3 |         42 |
+| c:\Users\ElijahMillard\Documents\TeachTube\src\webparts\teachTube\components\layout\navMenu.tsx                 | TypeScript JSX     |          0 |          0 |          1 |          1 |
+| c:\Users\ElijahMillard\Documents\TeachTube\src\webparts\teachTube\components\layout\popularContent.tsx          | TypeScript JSX     |          0 |          0 |          1 |          1 |
+| c:\Users\ElijahMillard\Documents\TeachTube\src\webparts\teachTube\components\layout\recentContent.tsx           | TypeScript JSX     |          0 |          0 |          1 |          1 |
+| c:\Users\ElijahMillard\Documents\TeachTube\src\webparts\teachTube\components\layout\sidebar.module.scss         | SCSS               |        167 |          1 |         25 |        193 |
+| c:\Users\ElijahMillard\Documents\TeachTube\src\webparts\teachTube\components\layout\sidebar.tsx                 | TypeScript JSX     |         89 |         19 |         13 |        121 |
+| c:\Users\ElijahMillard\Documents\TeachTube\src\webparts\teachTube\components\pages\helpPage.module.scss         | SCSS               |        167 |          3 |         30 |        200 |
+| c:\Users\ElijahMillard\Documents\TeachTube\src\webparts\teachTube\components\pages\helpPage.tsx                 | TypeScript JSX     |        170 |         12 |         17 |        199 |
+| c:\Users\ElijahMillard\Documents\TeachTube\src\webparts\teachTube\components\pages\homePage.module.scss         | SCSS               |         65 |          1 |         11 |         77 |
+| c:\Users\ElijahMillard\Documents\TeachTube\src\webparts\teachTube\components\pages\homePage.tsx                 | TypeScript JSX     |         69 |         11 |         11 |         91 |
+| c:\Users\ElijahMillard\Documents\TeachTube\src\webparts\teachTube\components\pages\topicPage.module.scss        | SCSS               |         62 |          1 |         11 |         74 |
+| c:\Users\ElijahMillard\Documents\TeachTube\src\webparts\teachTube\components\pages\topicPage.tsx                | TypeScript JSX     |         63 |          9 |         10 |         82 |
+| c:\Users\ElijahMillard\Documents\TeachTube\src\webparts\teachTube\components\resources\FAQResource.tsx          | TypeScript JSX     |          0 |          0 |          1 |          1 |
+| c:\Users\ElijahMillard\Documents\TeachTube\src\webparts\teachTube\components\resources\PDFResource.tsx          | TypeScript JSX     |          0 |          0 |          1 |          1 |
+| c:\Users\ElijahMillard\Documents\TeachTube\src\webparts\teachTube\components\resources\feedbackForm.module.scss | SCSS               |         83 |          0 |         13 |         96 |
+| c:\Users\ElijahMillard\Documents\TeachTube\src\webparts\teachTube\components\resources\feedbackForm.tsx         | TypeScript JSX     |         61 |          8 |         10 |         79 |
+| c:\Users\ElijahMillard\Documents\TeachTube\src\webparts\teachTube\components\resources\resourceCard.module.scss | SCSS               |         56 |          0 |          9 |         65 |
+| c:\Users\ElijahMillard\Documents\TeachTube\src\webparts\teachTube\components\resources\resourceCard.tsx         | TypeScript JSX     |         39 |          0 |          4 |         43 |
+| c:\Users\ElijahMillard\Documents\TeachTube\src\webparts\teachTube\components\resources\videoResource.tsx        | TypeScript JSX     |          0 |          0 |          1 |          1 |
+| c:\Users\ElijahMillard\Documents\TeachTube\src\webparts\teachTube\components\search\searchBar.module.scss       | SCSS               |         58 |          1 |          9 |         68 |
+| c:\Users\ElijahMillard\Documents\TeachTube\src\webparts\teachTube\components\search\searchBar.tsx               | TypeScript JSX     |         99 |          4 |          9 |        112 |
+| c:\Users\ElijahMillard\Documents\TeachTube\src\webparts\teachTube\components\search\searchOverlay.module.scss   | SCSS               |        157 |          2 |         24 |        183 |
+| c:\Users\ElijahMillard\Documents\TeachTube\src\webparts\teachTube\components\search\searchOverlay.tsx           | TypeScript JSX     |        201 |         28 |         25 |        254 |
+| c:\Users\ElijahMillard\Documents\TeachTube\src\webparts\teachTube\declarations.d.ts                             | TypeScript         |          8 |          3 |          1 |         12 |
+| c:\Users\ElijahMillard\Documents\TeachTube\src\webparts\teachTube\hooks\useDebounce.ts                          | TypeScript         |         12 |          5 |          5 |         22 |
+| c:\Users\ElijahMillard\Documents\TeachTube\src\webparts\teachTube\loc\en-us.js                                  | JavaScript         |         16 |          0 |          0 |         16 |
+| c:\Users\ElijahMillard\Documents\TeachTube\src\webparts\teachTube\loc\mystrings.d.ts                            | TypeScript         |         18 |          0 |          2 |         20 |
+| c:\Users\ElijahMillard\Documents\TeachTube\src\webparts\teachTube\mock\mockData.ts                              | TypeScript         |        185 |          6 |          8 |        199 |
+| c:\Users\ElijahMillard\Documents\TeachTube\src\webparts\teachTube\models\IContentItem.ts                        | TypeScript         |         13 |          4 |          1 |         18 |
+| c:\Users\ElijahMillard\Documents\TeachTube\src\webparts\teachTube\services\contentService.ts                    | TypeScript         |          0 |          0 |          1 |          1 |
+| c:\Users\ElijahMillard\Documents\TeachTube\tsconfig.json                                                        | JSON with Comments |          7 |          0 |          0 |          7 |
+| Total                                                                                                           |                    |     23,234 |        323 |        460 |     24,017 |
++-----------------------------------------------------------------------------------------------------------------+--------------------+------------+------------+------------+------------+

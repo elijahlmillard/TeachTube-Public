@@ -1,0 +1,21 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx/client-side-web-part-manifest.schema.json",
+  "id": "a7f3b2d1-9c4e-4a8f-b6d2-3e1f7c8a9b0e",
+  "alias": "TeachTubeAdminWebPart",
+  "componentType": "WebPart",
+  "version": "*",
+  "manifestVersion": 2,
+  "requiresCustomScript": false,
+  "supportedHosts": ["SharePointWebPart", "TeamsPersonalApp", "TeamsTab", "SharePointFullPage"],
+  "supportsThemeVariants": true,
+  "preconfiguredEntries": [{
+    "groupId": "5c03119e-3074-46fd-976b-c60198311f70",
+    "group": { "default": "Advanced" },
+    "title": { "default": "TeachTube Admin" },
+    "description": { "default": "TeachTube Admin Portal for Kansas City Public Schools" },
+    "officeFabricIconFontName": "Shield",
+    "properties": {
+      "description": "TeachTubeAdmin"
+    }
+  }]
+}

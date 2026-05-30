@@ -1,0 +1,237 @@
+@import '../../../teachTube/components/_variables';
+
+.contentLibrary {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.header {
+  background: #ffffff;
+  border: 0.5px solid #e5e7eb;
+  border-radius: 8px;
+  padding: 16px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+}
+
+.headerLeft {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.eyebrow {
+  font-size: 10px;
+  color: #6b7280;
+  letter-spacing: 0.8px;
+  text-transform: uppercase;
+}
+
+.title {
+  font-size: 22px;
+  font-weight: 500;
+  color: #111827;
+  margin: 0;
+}
+
+.headerRight {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.userLabel {
+  font-size: 12px;
+  color: #6b7280;
+}
+
+.badgeBlue {
+  background: #dbeafe;
+  color: #1e40af;
+  font-size: 11px;
+  font-weight: 500;
+  padding: 3px 10px;
+  border-radius: 20px;
+}
+
+.badgeAmber {
+  background: #fef3c7;
+  color: #92400e;
+  font-size: 11px;
+  font-weight: 500;
+  padding: 3px 10px;
+  border-radius: 20px;
+}
+
+.filters {
+  display: grid;
+  grid-template-columns: 1fr 160px 160px;
+  gap: 12px;
+  background: #ffffff;
+  border: 0.5px solid #e5e7eb;
+  border-radius: 8px;
+  padding: 14px 16px;
+}
+
+.searchInput {
+  border: 0.5px solid #d1d5db;
+  border-radius: 6px;
+  padding: 8px 10px;
+  font-size: 13px;
+  font-family: 'Segoe UI', sans-serif;
+  color: #111827;
+  width: 100%;
+  box-sizing: border-box;
+
+  &:focus {
+    outline: none;
+    border-color: #2563b0;
+  }
+}
+
+.select {
+  border: 0.5px solid #d1d5db;
+  border-radius: 6px;
+  padding: 8px 10px;
+  font-size: 13px;
+  font-family: 'Segoe UI', sans-serif;
+  color: #111827;
+  background: #ffffff;
+  width: 100%;
+  box-sizing: border-box;
+
+  &:focus {
+    outline: none;
+    border-color: #2563b0;
+  }
+}
+
+.tableCard {
+  background: #ffffff;
+  border: 0.5px solid #e5e7eb;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13px;
+}
+
+.th {
+  text-align: left;
+  padding: 10px 14px;
+  font-size: 11px;
+  font-weight: 500;
+  color: #6b7280;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  border-bottom: 0.5px solid #e5e7eb;
+  background: #f9fafb;
+}
+
+.tr {
+  border-bottom: 0.5px solid #f3f4f6;
+
+  &:last-child {
+    border-bottom: none;
+  }
+
+  &:hover {
+    background: #f9fafb;
+  }
+}
+
+.td {
+  padding: 12px 14px;
+  color: #111827;
+  vertical-align: middle;
+}
+
+.itemTitle {
+  font-weight: 500;
+  color: #111827;
+}
+
+.typeBadge {
+  font-size: 11px;
+  font-weight: 500;
+  padding: 3px 8px;
+  border-radius: 4px;
+  white-space: nowrap;
+}
+
+.typeVideo { background: #dbeafe; color: #1e40af; }
+.typeGuide { background: #d1fae5; color: #065f46; }
+.typeFaq { background: #ede9fe; color: #5b21b6; }
+.typeForm { background: #fef3c7; color: #92400e; }
+.typePolicy { background: #fee2e2; color: #991b1b; }
+
+.statusBadge {
+  font-size: 11px;
+  font-weight: 500;
+  padding: 3px 10px;
+  border-radius: 20px;
+  white-space: nowrap;
+}
+
+.statusPublished { background: #d1fae5; color: #065f46; }
+.statusInReview { background: #fef3c7; color: #92400e; }
+.statusDraft { background: #f3f4f6; color: #374151; }
+.statusArchived { background: #fee2e2; color: #991b1b; }
+
+.actions {
+  display: flex;
+  gap: 6px;
+  align-items: center;
+}
+
+.btnEdit {
+  background: #ffffff;
+  color: #374151;
+  border: 0.5px solid #d1d5db;
+  border-radius: 4px;
+  padding: 4px 10px;
+  font-size: 12px;
+  font-family: 'Segoe UI', sans-serif;
+  cursor: pointer;
+
+  &:hover { background: #f9fafb; }
+}
+
+.btnArchive {
+  background: #dc2626;
+  color: #ffffff;
+  border: none;
+  border-radius: 4px;
+  padding: 4px 10px;
+  font-size: 12px;
+  font-family: 'Segoe UI', sans-serif;
+  cursor: pointer;
+
+  &:hover { background: #b91c1c; }
+}
+
+.btnDelete {
+  background: #ffffff;
+  color: #dc2626;
+  border: 0.5px solid #fca5a5;
+  border-radius: 4px;
+  padding: 4px 10px;
+  font-size: 12px;
+  font-family: 'Segoe UI', sans-serif;
+  cursor: pointer;
+
+  &:hover { background: #fee2e2; }
+}
+
+.empty {
+  padding: 32px;
+  text-align: center;
+  color: #9ca3af;
+  font-size: 13px;
+}

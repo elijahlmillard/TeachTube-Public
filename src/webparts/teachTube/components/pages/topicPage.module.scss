@@ -1,0 +1,74 @@
+@import '../variables';
+
+.topicPage {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  width: 100%;
+  max-width: 900px;
+}
+
+.header {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.subtitle {
+  color: $text-secondary;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: 1rem;
+}
+
+.pageCard {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  background: $surface;
+  border: none;
+  border-left: 4px solid $primary;
+  border-radius: $border-radius;
+  padding: 1.25rem;
+  cursor: pointer;
+  text-align: left;
+  box-shadow: $shadow-sm;
+  transition: all 0.15s ease;
+
+  &:hover {
+    border-left-color: $secondary;
+    box-shadow: $shadow-md;
+    transform: translateY(-2px);
+  }
+
+  &:active {
+    transform: translateY(0);
+  }
+}
+
+.pageTitle {
+  font-size: 1rem;
+  font-weight: 700;
+  color: $text-primary;
+}
+
+.pageCount {
+  color: $text-muted;
+  font-size: 0.8rem;
+}
+
+.empty {
+  padding: 2rem;
+  text-align: center;
+  color: $text-muted;
+}
+
+// ─── Responsive ───────────────────────────────────────────────────────────────
+@media (max-width: 768px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+}

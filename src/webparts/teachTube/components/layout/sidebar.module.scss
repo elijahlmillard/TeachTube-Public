@@ -1,0 +1,193 @@
+@import '../variables';
+
+.sidebar {
+  width: 220px;
+  min-width: 220px;
+  background: $navy;
+  display: flex;
+  flex-direction: column;
+  padding: 0;
+  flex-shrink: 0;
+  min-height: 100vh;
+}
+
+.sidebarHiddenMobile {
+  @media (max-width: 1024px) {
+    display: none;
+  }
+}
+
+.brand {
+  padding: 0.75rem 1rem;
+  border-bottom: 1px solid $navy-border;
+  display: flex;
+  align-items: center;
+}
+
+.logo {
+  width: 200px;
+  height: auto;
+  mix-blend-mode: screen;
+}
+
+.nav {
+  padding: 0.75rem 0.75rem 0 0.75rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.navItem {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.6rem 0.75rem;
+  background: none;
+  border: none;
+  cursor: pointer;
+  border-radius: $border-radius-sm;
+  color: $text-on-dark;
+  transition: all 0.15s ease;
+
+  &:hover {
+    background: $navy-light;
+    color: $secondary;
+  }
+}
+
+.navItemBack {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.6rem 0.75rem;
+  background: $navy-light;
+  border: none;
+  cursor: pointer;
+  border-radius: $border-radius-sm;
+  color: $secondary;
+  font-weight: 600;
+  transition: all 0.15s ease;
+
+  &:hover {
+    background: $secondary;
+    color: $navy;
+  }
+}
+
+.navIcon {
+  color: inherit;
+  font-size: 1rem;
+  flex-shrink: 0;
+}
+
+.divider {
+  height: 1px;
+  background: $navy-border;
+  margin: 0.75rem 1rem;
+}
+
+.section {
+  padding: 0 0.75rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+}
+
+.sectionHeader {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0 0.5rem;
+  margin-bottom: 0.25rem;
+}
+
+.sectionIcon {
+  color: $text-muted-on-dark;
+  font-size: 0.85rem;
+}
+
+.sectionLabel {
+  color: $text-muted-on-dark;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  font-size: 0.7rem;
+}
+
+.itemList {
+  display: flex;
+  flex-direction: column;
+  gap: 0.15rem;
+}
+
+.listItem {
+  display: block;
+  width: auto;
+  text-align: left;
+  padding: 0.4rem 0.75rem;
+  background: none;
+  border: none;
+  cursor: pointer;
+  border-radius: $border-radius-sm;
+  color: $text-on-dark;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  max-width: 190px;
+  font-size: 0.85rem;
+  transition: all 0.15s ease;
+
+  &:hover {
+    background: $navy-light;
+    color: $secondary;
+  }
+}
+
+// ─── Responsive ───────────────────────────────────────────────────────────────
+@media (max-width: 1024px) {
+  .sidebar {
+    width: 100%;
+    min-height: unset;
+    flex-direction: column;
+    padding: 0.75rem 1rem;
+    border-bottom: 1px solid $navy-border;
+    align-self: auto;
+  }
+
+@media (max-width: 1024px) {
+  .brand {
+    width: 100%;
+    padding: 0.75rem 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-bottom: 1px solid $navy-border;
+  }
+
+  .logo {
+    width: 180px;
+    height: auto;
+  }
+}
+
+  .nav {
+    flex-direction: column;
+    padding: 0.25rem 0;
+    width: 100%;
+  }
+
+  .navItem {
+    justify-content: flex-start;
+    width: 100%;
+  }
+
+  .divider {
+    display: none;
+  }
+
+  .section {
+    display: flex;
+    width: 100%;
+    margin-top: 0.75rem;
+  }
+}

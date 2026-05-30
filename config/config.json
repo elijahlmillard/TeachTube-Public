@@ -1,0 +1,27 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/config.2.0.schema.json",
+  "version": "2.0",
+  "bundles": {
+    "teach-tube-web-part": {
+      "components": [
+        {
+          "entrypoint": "./lib/webparts/teachTube/TeachTubeWebPart.js",
+          "manifest": "./src/webparts/teachTube/TeachTubeWebPart.manifest.json"
+        }
+      ]
+    },
+    "teach-tube-admin-web-part": {
+      "components": [
+        {
+          "entrypoint": "./lib/webparts/teachTubeAdmin/TeachTubeAdminWebPart.js",
+          "manifest": "./src/webparts/teachTubeAdmin/TeachTubeAdminWebPart.manifest.json"
+        }
+      ]
+    }
+  },
+  "externals": {},
+  "localizedResources": {
+    "TeachTubeWebPartStrings": "lib/webparts/teachTube/loc/{locale}.js",
+    "TeachTubeAdminWebPartStrings": "lib/webparts/teachTubeAdmin/loc/{locale}.js"
+  }
+}
